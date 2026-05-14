@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="个人心得体会、技术内容分享、项目复盘与读书摘录。"
+    />
+    <title>慢写札记 | 心得与技术分享</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="慢写札记首页">
+        <span class="brand-mark">札</span>
+        <span>
+          <strong>慢写札记</strong>
+          <small>Thoughts / Code / Review</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#notes">心得</a>
+        <a href="#tech">技术</a>
+        <a href="#reviews">复盘</a>
+        <a href="#about">关于</a>
+      </nav>
+
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切换明暗主题">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow">个人心得 · 技术笔记 · 长期主义</p>
+          <h1 id="heroTitle">把经历写清楚，把技术讲明白。</h1>
+          <p class="hero-lede">
+            这里记录真实项目里的判断、踩坑后的复盘、读书和生活里的片段。希望每一篇都不只是“发布过”，而是真的留下一个可回头使用的思考坐标。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#notes">浏览最新文章</a>
+            <a class="text-action" href="#about">认识作者</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="./assets/field-notes.png"
+            alt="一张摆放着笔记本、代码纸张和茶杯的个人写作桌面插画"
+            width="1600"
+            height="1000"
+          />
+          <figcaption>
+            <span>本周主题</span>
+            <strong>把复杂系统拆成可以解释的小块</strong>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="ticker" aria-label="站点摘要">
+        <div><strong>36</strong><span>篇公开笔记</span></div>
+        <div><strong>8</strong><span>个技术专题</span></div>
+        <div><strong>12</strong><span>次项目复盘</span></div>
+        <div><strong>每周</strong><span>更新一次</span></div>
+      </section>
+
+      <section class="content-shell" id="notes" aria-labelledby="notesTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Latest Notes</p>
+          <h2 id="notesTitle">最新分享</h2>
+        </div>
+
+        <div class="tools-row">
+          <label class="search-box">
+            <span>搜索</span>
+            <input id="searchInput" type="search" placeholder="输入关键词" autocomplete="off" />
+          </label>
+          <div class="filter-group" aria-label="文章分类筛选">
+            <button class="filter-pill is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-pill" type="button" data-filter="心得">心得</button>
+            <button class="filter-pill" type="button" data-filter="技术">技术</button>
+            <button class="filter-pill" type="button" data-filter="复盘">复盘</button>
+          </div>
+        </div>
+
+        <div class="article-grid" id="articleGrid"></div>
+      </section>
+
+      <section class="split-band" id="tech" aria-labelledby="techTitle">
+        <div>
+          <p class="eyebrow">Tech Map</p>
+          <h2 id="techTitle">技术内容方向</h2>
+          <p>
+            文章会优先写清楚“为什么这样做”，再讲“怎么做”。代码只是结果，真正值得复用的是约束、取舍和排错路径。
+          </p>
+        </div>
+        <div class="topic-board" aria-label="技术专题">
+          <a href="#notes"><span>01</span>前端工程化</a>
+          <a href="#notes"><span>02</span>后端接口设计</a>
+          <a href="#notes"><span>03</span>部署与运维</a>
+          <a href="#notes"><span>04</span>AI 工具实践</a>
+          <a href="#notes"><span>05</span>阅读源码</a>
+          <a href="#notes"><span>06</span>效率工作流</a>
+        </div>
+      </section>
+
+      <section class="review-lane" id="reviews" aria-labelledby="reviewsTitle">
+        <div class="section-heading">
+          <p class="eyebrow">Project Review</p>
+          <h2 id="reviewsTitle">项目复盘</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <time datetime="2026-05">2026.05</time>
+            <h3>一个小站从想法到上线</h3>
+            <p>记录域名备案、页面搭建、静态资源、部署流程和后续内容节奏。</p>
+          </article>
+          <article>
+            <time datetime="2026-04">2026.04</time>
+            <h3>把零散脚本整理成工具箱</h3>
+            <p>复盘一次“越写越乱”的自动化脚本重构，保留判断清单。</p>
+          </article>
+          <article>
+            <time datetime="2026-03">2026.03</time>
+            <h3>一次接口性能问题排查</h3>
+            <p>从用户反馈、日志采样、数据库索引到缓存策略的完整路径。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-band" id="about" aria-labelledby="aboutTitle">
+        <div class="about-card">
+          <p class="eyebrow">About</p>
+          <h2 id="aboutTitle">你好，我在这里整理长期有效的经验。</h2>
+          <p>
+            这个网站适合放个人心得、技术笔记、问题排查、工具清单和读书摘录。你可以把它当作公开版知识库，也可以作为个人品牌主页的起点。
+          </p>
+        </div>
+        <form class="mail-card" action="#" method="post">
+          <label for="email">订阅更新</label>
+          <div>
+            <input id="email" type="email" placeholder="you@example.com" />
+            <button type="submit">订阅</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 慢写札记. 保持记录，保持清醒。</p>
+      <a href="https://beian.miit.gov.cn/" rel="noreferrer">粤ICP备2023051433号-1</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
